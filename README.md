@@ -5,7 +5,6 @@
 **OhMyBench** builds a personal benchmark directly from your coding-agent history—testing models on the work *you* actually hand off and where agents previously failed you, so you can pick the cheapest model that reliably handles each kind of your work.
 
 ![Example OhMyBench report](assets/example-report.png)
-*Example output report (illustrative scores).*
 
 ## Quick Start
 
