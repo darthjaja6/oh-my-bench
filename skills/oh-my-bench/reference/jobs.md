@@ -71,7 +71,8 @@ Write `jobs/<session>.json`:
 - **satisfaction**: 1 to 5, using the rubric below, or `null` if the session gives no
   sign of how the job went.
 - **score_reason**: one or two sentences explaining the score: what went well, what
-  did not. Cite turn numbers.
+  did not, and whether any rework came from an agent mistake or from missing user
+  context. Cite turn numbers.
 
 ## Satisfaction rubric
 
@@ -105,8 +106,9 @@ Answer these in order:
 Adjustments:
 - Anger or swearing caps the score at 2.
 - Praise lifts a score to 5 only if there were no errors.
-- A change of mind by the user is not the agent's fault. Judge the agent against
-  what was asked at each point.
+- A change of mind or an unstated requirement supplied only later by the user is not
+  the agent's fault. Judge the agent against what was knowable from the workspace and
+  request at each point.
 - An interruption by the user usually signals a problem; read why it happened.
 - If the session ends with no sign of how the job went (no reply, no follow-up),
   use `null` and say so. Silence is not success.

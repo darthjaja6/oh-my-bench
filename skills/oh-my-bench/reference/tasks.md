@@ -36,8 +36,9 @@ Write `benchmarks/<pattern>/core.json` (copying `name` from `input.json`'s `patt
 ```
 
 Be concrete: "finds the real cause across several files" is a core element; "is
-careful" is not. Failure modes are what the agents actually did wrong in the
-low-scored jobs.
+careful" is not. Failure modes are substantive mistakes the agents made in the
+low-scored jobs despite having enough information to avoid them—leave out rework caused
+only by missing user context or changing requirements.
 
 ## Step C: write 6 to 8 Harbor tasks (at least 5)
 
@@ -73,13 +74,16 @@ local, single-issue puzzles where one quick read or command points straight to t
 answer. Take difficulty from what genuinely challenges strong agents on real work, never
 from ambiguity, missing conventions, or wording traps.
 
-Match the effort a skilled person needed on the real job. Surround the target material
-with realistic neighboring code, history, data, or full-length documents so locating
-what matters requires genuine navigation and filtering. Build each task around
-interacting requirements and silent pitfalls backed by plausible distractors. Addressing
-only the most obvious surface issue should leave silent errors elsewhere or break a
-preservation or consistency constraint, and conclusions should be derived, run, or
-verified rather than read off from existing text.
+Set the starting state of `/work` right before the decisive work, condensing routine
+earlier setup into existing files so the task matches the real decision's effort rather
+than replaying boilerplate. Surround the target material with realistic neighboring
+code, history, data, or full-length documents so locating what matters requires genuine
+navigation and filtering. Build each task around a coherent chain of interacting
+requirements and silent pitfalls backed by plausible distractors rather than stitching
+unrelated hard subproblems into one sprawling marathon. Addressing only the most obvious
+surface issue should leave silent errors elsewhere or break a preservation or
+consistency constraint, and conclusions should be derived, run, or verified rather than
+read off from existing text.
 
 ### The prompt (`instruction.md`)
 

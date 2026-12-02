@@ -42,8 +42,9 @@ Now open `task.toml`, `benchmarks/<pattern>/core.json`, `solution/`, `tests/`, a
    Step 1 scan already identified most of the hidden causes without running an
    experiment.
 2. **Genuine difficulty.** Flag an issue if the task reduces to a single local fix or
-   shallow read in a miniature workspace rather than interacting requirements and
-   plausible distractors at a scale matching `[metadata].estimated_minutes`, or if
+   shallow read in a miniature workspace rather than a coherent chain of interacting
+   requirements and plausible distractors at a realistic scale, if it is padded with
+   uncondensed routine setup or unrelated hard subproblems stitched together, or if
    `tests/spec.json` omits deterministic `checks` when the work leaves programmatically
    verifiable state in `/work`.
 3. **Honest probes.** Check `probes.json` and each probe's `solve.sh`: `wrong` probes
