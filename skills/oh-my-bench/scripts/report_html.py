@@ -13,6 +13,8 @@ from html import escape
 
 PALETTE = ["#5B5BD6", "#12A38A", "#E09A2C", "#D9506A", "#8B6BD6", "#5F7187", "#3E9A4D", "#C9579A"]
 INK, MUTE, GHOST = "#0f172a", "#64748b", "#cbd5e1"
+REPO_URL = "https://github.com/darthjaja6/oh-my-bench"
+REPO_LABEL = "github.com/darthjaja6/oh-my-bench"
 # Chart viewBox widths match their rendered pixel widths in the 1072px content area,
 # so text sizes stay the same in every chart.
 CONTENT_W = 1072
@@ -344,6 +346,8 @@ h1 {{ font-size:34px; letter-spacing:-.02em; margin:0 0 10px; }}
 h2 {{ font-size:20px; margin:0 0 4px; letter-spacing:-.01em; }}
 .lead {{ font-size:17px; color:#334155; max-width:760px; margin:0; }}
 .meta {{ color:{MUTE}; font-size:13px; margin:12px 0 0; }}
+.meta a {{ color:#475569; text-decoration:none; border-bottom:1px solid #cbd5e1; }}
+.meta a:hover {{ color:{INK}; border-bottom-color:{INK}; }}
 .headline {{ font-size:15px; font-weight:600; margin:14px 0 0; max-width:820px; }}
 section {{ margin-top:40px; }}
 .hint {{ color:{MUTE}; margin:10px 0 16px; font-size:13.5px; }}
@@ -384,7 +388,7 @@ tr.group td {{ font-weight:650; padding-top:18px; }}
 <h1>Your agent benchmark</h1>
 <p class="lead">How well do AI agents handle the work you actually give them? Each task recreates a kind of job from
 your coding-agent history, focusing on where agents struggled, and is scored automatically in a sandbox.</p>
-<p class="meta">{escape(" · ".join(meta))}</p>
+<p class="meta">{escape(" · ".join(meta))} · Built with <a href="{REPO_URL}" target="_blank" rel="noopener noreferrer">{REPO_LABEL}</a></p>
 {headline}
 {body}
 {not_measured}
