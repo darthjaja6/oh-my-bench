@@ -9,16 +9,22 @@
 
 ## Quick Start
 
-Requires Docker running locally (your agent handles the rest).
+Requires Docker running locally. Paste this into your coding agent (Claude Code, Codex, etc.):
 
-**1. Install**
+```text
+Install https://github.com/darthjaja6/oh-my-bench and use it to build my personal benchmark and compare models on it.
+```
+
+Your agent installs the skill, mines your local history, builds the tasks under `~/.oh-my-bench/`, asks which models you want to compare, and generates `report.html`.
+
+<details>
+<summary>Or install manually first</summary>
 
 ```bash
 npx skills add darthjaja6/oh-my-bench -g
 ```
 
-<details>
-<summary>Or clone and symlink manually</summary>
+Or clone and symlink directly:
 
 ```bash
 git clone https://github.com/darthjaja6/oh-my-bench.git && cd oh-my-bench
@@ -27,13 +33,9 @@ ln -sfn "$PWD/skills/oh-my-bench" ~/.claude/skills/oh-my-bench
 ln -sfn "$PWD/skills/oh-my-bench" ~/.codex/skills/oh-my-bench
 ln -sfn "$PWD/skills/oh-my-bench" ~/.agents/skills/oh-my-bench
 ```
+
+Then ask your agent: `Use oh-my-bench to build my personal benchmark and compare models on it.`
 </details>
-
-**2. Run** — Open your coding agent and say:
-
-> Use `oh-my-bench` to build my personal benchmark and compare models on it.
-
-Your agent mines your local history, builds the tasks under `~/.oh-my-bench/`, asks which models you want to compare, and generates `report.html`.
 
 ## How It Works
 
