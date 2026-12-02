@@ -58,6 +58,6 @@ Capabilities are organized as small drop-in files so adding support is a single 
 - **History sources:** `skills/oh-my-bench/scripts/sources/<harness>.py` (Codex and Claude Code built in)
 - **Runtime stacks:** `skills/oh-my-bench/runtimes/<stack>.Dockerfile` (`python` built in)
 
-When your agent hits an unsupported setup within offline-sandbox scope, it adds the missing module locally so your run succeeds—pull requests contributing new modules back upstream are welcome!
+When your agent hits an unsupported setup within offline-sandbox scope, it adds the missing module locally so your run succeeds—pull requests contributing new modules back upstream are welcome (see [`CONTRIBUTING.md`](CONTRIBUTING.md)).
 
 See [`design.md`](design.md) for architecture details and [`SKILL.md`](skills/oh-my-bench/SKILL.md) for the workflow specification. Released under [MIT](LICENSE).
